@@ -4,7 +4,7 @@
 
 # TonieESP 📻
 
-[![HACS Custom](https://img.shields.io/badge/HACS-Custom-orange.svg)](https://hacs.xyz/)
+[![Home Assistant Marketplace](https://img.shields.io/badge/Home%20Assistant-Marketplace-41BDF5.svg)](https://www.home-assistant.io/integrations/marketplace/)
 [![GitHub Release](https://img.shields.io/github/v/release/vitals5/tonieesp)](https://github.com/vitals5/tonieesp/releases)
 [![CI Tests](https://github.com/vitals5/tonieesp/actions/workflows/test.yml/badge.svg)](https://github.com/vitals5/tonieesp/actions/workflows/test.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
@@ -66,22 +66,23 @@ ESPHome manages hardware drivers (NFC transceiver, DAC/speaker, LIS3DH accelerom
 
 ---
 
+<!-- ha-marketplace:exclude-start -->
+
 ## 🚀 Installation
 
-### Option 1: HACS (Recommended)
+### Option 1: Home Assistant Marketplace (Recommended)
 
-Click the button below to add the repository directly to your Home Assistant instance:
+Click the button below to open this repository directly in your Home Assistant Marketplace (built into Home Assistant 2026.11+):
 
-[![Open your Home Assistant instance and open a repository inside the Home Assistant Community Store.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=vitals5&repository=tonieesp&category=integration)
+[![Open your Home Assistant instance and open a repository in the Marketplace.](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=vitals5&repository=tonieesp&category=integration)
 
-Or add it manually in HACS:
+Or add it manually via the Home Assistant Marketplace:
 
-1. Open **HACS** in your Home Assistant sidebar.
-2. Click the three dots in the top right corner and select **Custom repositories**.
-3. Enter repository URL: `https://github.com/vitals5/tonieesp`
-4. Select category: **Integration**.
-5. Click **Add**, find **TonieESP** in the list, and click **Download**.
-6. Restart Home Assistant.
+1. Go to **Settings** ➔ **Marketplace** in Home Assistant.
+2. In the upper-right corner, select **Add from link**.
+3. Under **GitHub link**, enter `https://github.com/vitals5/tonieesp` (or `vitals5/tonieesp`) and select **Add** (if prompted for a type, select **Integration** and select **Add** again).
+4. Select **TonieESP** from the list to open its page and click **Install**.
+5. Restart Home Assistant if prompted.
 
 ### Option 2: Manual Installation
 
@@ -90,6 +91,8 @@ Or add it manually in HACS:
 3. Restart Home Assistant.
 
 ---
+
+<!-- ha-marketplace:exclude-end -->
 
 ## ⚙️ Initial Setup
 
